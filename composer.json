@@ -3,7 +3,14 @@
     "description": "Bounded HTTP transport for A2A Forge: PSR-18 client with enforced per-request timeouts, response-size limits, and explicit redirect policy.",
     "type": "library",
     "license": "MIT",
-    "keywords": ["a2a", "agent2agent", "ai-agents", "http", "transport", "sdk"],
+    "keywords": [
+        "a2a",
+        "agent2agent",
+        "ai-agents",
+        "http",
+        "transport",
+        "sdk"
+    ],
     "authors": [
         {
             "name": "A2A Forge contributors"
@@ -33,15 +40,5 @@
         "sort-packages": true
     },
     "minimum-stability": "stable",
-    "prefer-stable": true,
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../../packages/core",
-            "options": {
-                "symlink": true,
-                "versions": {"a2a-forge/core": "1.0.0"}
-            }
-        }
-    ]
+    "prefer-stable": true
 }
